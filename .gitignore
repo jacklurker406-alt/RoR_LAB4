@@ -1,0 +1,45 @@
+# Bundler
+/.bundle
+/vendor/bundle
+
+# Environment / secrets
+/.env*
+!/.env.example
+/config/master.key
+/config/credentials/*.key
+
+# Logs and temp files
+/log/*
+/tmp/*
+!/log/.keep
+!/tmp/.keep
+/tmp/pids/*
+!/tmp/pids/
+!/tmp/pids/.keep
+/tmp/storage/*
+!/tmp/storage/
+!/tmp/storage/.keep
+
+# Databases and uploaded files
+/storage/*
+!/storage/.keep
+/public/uploads
+
+# Assets
+/public/assets
+/node_modules
+
+# Test / coverage
+/coverage
+
+# Editors and OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Byebug / irb history
+.byebug_history
+.irb_history
